@@ -3,7 +3,8 @@
 Étudiant en **Master Big Data & Intelligence Artificielle** à l'Université Ibn Tofail (Kénitra, Maroc).
 
 **Je cherche un stage PFE de 6 mois à partir de janvier 2027 en Data / IA** : Kénitra, Rabat,
-Casablanca, Meknès ou à distance. Contact : [LinkedIn](https://www.linkedin.com/in/el-bettachi-souhail-0a3550253/)
+Casablanca, Meknès ou à distance. Contact : [LinkedIn](https://www.linkedin.com/in/el-bettachi-souhail-0a3550253/) ·
+selbettachi446@gmail.com
 
 ## Projets
 
