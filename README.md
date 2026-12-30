@@ -3,7 +3,7 @@
 Étudiant en **Master Big Data & Intelligence Artificielle** à l'Université Ibn Tofail (Kénitra, Maroc).
 
 **Je cherche un stage PFE de 6 mois à partir de janvier 2027 en Data / IA** : Kénitra, Rabat,
-Casablanca, Meknès ou à distance. Contact : [LinkedIn](https://www.linkedin.com/in/el-bettachi-souhail-0a3550253/) ·
+Casablanca, Meknès ou à distance. Contact : [Portfolio](https://souhail-elbettachi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/el-bettachi-souhail-0a3550253/) ·
 selbettachi446@gmail.com
 
 ## Projets phares
@@ -28,6 +28,7 @@ du profil. Projet personnel. `YOLOv8` `Flask` `SQLAlchemy`
 
 | Projet | Sujet | Technologies |
 |---|---|---|
+| [portfolio](https://github.com/souhail-elbettachi/portfolio) | Mon site personnel en 3D, en français et en anglais ([voir le site](https://souhail-elbettachi.vercel.app)). Projet personnel | JavaScript, Three.js |
 | [streaming-logs-kafka](https://github.com/souhail-elbettachi/streaming-logs-kafka) | Kafka Streams face à une concurrence manuelle. Ma partie : vérification et benchmark | Java, Kafka |
 | [air-quality-sma-gnn](https://github.com/souhail-elbettachi/air-quality-sma-gnn) | Prévision de la qualité de l'air. Ma partie : données et graphe | PyTorch, JADE |
 | [hdfs-placement-optimization](https://github.com/souhail-elbettachi/hdfs-placement-optimization) | Placement des blocs HDFS. Ma partie : algorithme génétique | Python, Hadoop |
